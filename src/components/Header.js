@@ -21,7 +21,7 @@ const Header = () => {
                 </div>
                 <div className="col-lg-6 col-xm-12">
                   <div id="home" className="main-info">
-                    <h1>Daniel Yankiver</h1>
+                    <h1>Daniel A. Yankiver</h1>
                     <Typed 
                         className="typed-text"
                         strings={["Software Engineer", "Frontend Developer", "Fullstack Engineer", "Filmmaker"]}
